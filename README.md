@@ -82,4 +82,4 @@ A disponibilização pública dos arquivos será condicionada à verificação d
 
 O repositório encontra-se em desenvolvimento, acompanhando as etapas de organização documental, sistematização bibliográfica, aprofundamento teórico e elaboração da pesquisa histórica.
 
-Sua estrutura poderá ser atualizada conforme o avanço da investigação e a incorporação de novos documentos e registros.
+Organização documental do Vault de pesquisa.
